@@ -9,6 +9,7 @@
 Design and implement a Python program that simulates a **Student Grade Management System** using functions and control structures.
 
 **Objectives — reinforce your understanding of:**
+
 - Writing and calling user-defined functions
 - Using control flow statements (`if-elif-else`)
 - Applying basic input validation
@@ -108,6 +109,7 @@ Grade: B
 ## ✅ Achievement Criteria & Passing Rules
 
 > **Important Requirements:**
+>
 > - Students must receive at least **partial (non-zero) credit** in every evaluated section — no component can be left blank or unattempted.
 > - To pass, students must **fully achieve at least two major skills**:
 >   1. **Data Structures**
