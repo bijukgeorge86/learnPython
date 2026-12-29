@@ -1,6 +1,20 @@
-Assignment 3: Check Unique Characters in a String
-Problem Statement: Write a function has_unique_chars(s) that checks whether a given string contains all unique characters.
+# 🐍 PYTHON PROGRAMMING — ASSIGNMENT 3
 
-Do not use Python’s built-in set data structure. 
-Allowed characters: All ASCII characters (a-z, A-Z, 0-9, symbols). 
-Example: Input: s = python Output: True
+> **Assignment Title:** **Check Unique Characters in a String**
+
+---
+
+## 📌 Problem Statement
+
+Write a function `has_unique_chars(s)` that checks whether a given string contains all unique characters.
+
+- Do not use Python’s built-in `set` data structure.
+- Allowed characters: All ASCII characters (a-z, A-Z, 0-9, symbols).
+
+---
+
+## 💻 Sample Inputs & Output
+
+```text
+Input: s = python
+Output: True
